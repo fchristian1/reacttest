@@ -1,6 +1,6 @@
 @import "tailwindcss";
 nav, main, footer{
-  @apply bg-gray-700 shadow shadow-gray-500 rounded;
+  @apply bg-gray-500 shadow shadow-gray-300 rounded;
 }
 nav, footer{
   @apply flex justify-center items-center gap-1 p-1;
@@ -13,4 +13,13 @@ body {
 }
 main{
   @apply flex flex-col flex-1 gap-1 min-h-0 overflow-hidden;
+}
+.btn {
+  @apply bg-amber-200 px-2 border-2 hover:border-amber-500 border-transparent rounded cursor-pointer
+}
+.btn-sm {
+  @apply bg-amber-200 px-1 border-2 hover:border-amber-500 border-transparent rounded cursor-pointer text-xs
+}
+.active.green {
+  @apply bg-green-200 border-green-500;
 }
